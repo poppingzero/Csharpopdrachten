@@ -12,10 +12,10 @@ class Program
 {
     static void Main(string[] args)
     {
-        Console.Write("Vul het eerste getal in: ");
+        Console.WriteLine("Vul het eerste getal in: ");
         float eerste = float.Parse(Console.ReadLine());
 
-        Console.Write("Vul het tweede getal in: ");
+        Console.WriteLine("Vul het tweede getal in: ");
         float tweede = float.Parse(Console.ReadLine());
 
         Console.WriteLine("wil je 1 = optellen & aftrekken, 2 = optellen & vermenigvuldigen, 3 = optellen & delen;");
