@@ -11,12 +11,12 @@ class Program
             int user_choice = int.Parse(Console.ReadLine());
             Console.Clear();
             
-            int[] user_array = new int[user_choice];
+            int[] array = new int[user_choice];
             
             for (int i = 0; i < user_choice; i++)
             {
-                user_array[i] = i + 1;
-                Console.WriteLine(user_array[i]);
+                array[i] = i + 1;
+                Console.WriteLine(array[i]);
             }
             
         }
