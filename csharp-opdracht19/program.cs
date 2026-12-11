@@ -17,7 +17,7 @@ namespace csharp_opdracht19
             
             int cijfer = klanten.Count();
 
-            var eerste = klanten.First();   
+            Klant eerste = klanten.First();   
 
             foreach (Klant k in gesorteerd)
             {
@@ -26,6 +26,9 @@ namespace csharp_opdracht19
 
             {
                 Console.WriteLine($"er zijn {cijfer} klanten");
+            }
+            {
+                Console.WriteLine($"eerste klant:{eerste.Naam}");
             }
         }
     }
