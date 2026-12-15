@@ -22,7 +22,7 @@ class Program
 
             if (double.TryParse(tekst, out double cijfer))
             {
-                if (cijfer > 10 || cijfer < 0)
+                if (cijfer > 10 || cijfer < 1)
                 {
                     Console.WriteLine("je cijfer is buiten bereik, probeer opnieuw.");
                 }
